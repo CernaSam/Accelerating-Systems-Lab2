@@ -1,0 +1,823 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Wed Nov  5 17:25:09 2025
+# Process ID: 8772
+# Current directory: C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent17732 C:\Users\Samo\Desktop\Lab2_handout\Lab2_MatMul\Lab2_MatMul.xpr
+# Log file: C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/vivado.log
+# Journal file: C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.xpr
+Scanning sources...
+Finished scanning sources
+WARNING: [filemgmt 56-3] IP Repository Path: Could not find the directory 'C:/Users/Samo/Desktop/lab2_tcl/lab2/ip_repo/MatMul_1.0'.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+WARNING: [IP_Flow 19-2248] Failed to load user IP repository 'c:/Users/Samo/Desktop/lab2_tcl/lab2/ip_repo/MatMul_1.0'; Can't find the specified path.
+If this directory should no longer be in your list of user repositories, go to the IP Settings dialog and remove it.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.3/data/ip'.
+open_project: Time (s): cpu = 00:00:18 ; elapsed = 00:00:10 . Memory (MB): peak = 671.070 ; gain = 103.031
+update_compile_order -fileset sources_1
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'mat_mul_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj mat_mul_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mat_mul
+INFO: [VRFC 10-311] analyzing module bram
+INFO: [VRFC 10-311] analyzing module MAC
+INFO: [VRFC 10-311] analyzing module AGU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mat_mul_tb
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto c7db0e12a9d84bbd9ea4a69b7f056d0c --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot mat_mul_tb_behav xil_defaultlib.mat_mul_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.AGU_default
+Compiling module xil_defaultlib.bram_default
+Compiling module xil_defaultlib.MAC_default
+Compiling module xil_defaultlib.mat_mul_default
+Compiling module xil_defaultlib.mat_mul_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot mat_mul_tb_behav
+
+****** Webtalk v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim/xsim.dir/mat_mul_tb_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Wed Nov  5 17:26:11 2025...
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:09 . Memory (MB): peak = 698.375 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '9' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "mat_mul_tb_behav -key {Behavioral:sim_1:Functional:mat_mul_tb} -tclbatch {mat_mul_tb.tcl} -view {C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/behav1.wcfg} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+open_wave_config C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/behav1.wcfg
+source mat_mul_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 100000ns
+
+Matrix A:
+        848	         24	        880	        440	        101	         83	        402	         63	        341	        838	        374	        951	        103	        515	        746	        249	
+        960	         32	        935	        612	        102	          9	        982	        988	        970	        177	        971	        444	        866	        302	        490	        484	
+        720	        547	        885	        568	        873	        817	        554	        365	        908	        890	        975	        593	        845	         49	        443	        407	
+        478	        109	        451	        211	        677	        555	        541	        762	        791	         51	        140	        255	        187	        671	        176	        666	
+        938	        746	        968	        830	        102	        373	        341	        681	        835	        569	        313	        675	        360	        677	        551	        526	
+        301	        289	        611	        117	         74	        470	        926	        951	         49	        390	        712	        680	        818	        441	        116	        348	
+        247	        521	        966	          2	        714	        929	        448	        597	        510	        898	        513	        176	        726	        389	        625	        319	
+         47	        647	        330	         80	         82	        754	        101	        142	        266	        948	         83	        904	        339	        422	        999	        476	
+        586	        816	        280	        627	        895	        156	        737	        395	        228	        512	        687	          5	        811	        288	        777	        470	
+        164	        143	        756	        234	         75	        214	         46	        104	        233	        305	        822	        104	        432	         38	        172	         14	
+        257	        563	        548	         89	        631	        290	        583	         40	         88	        449	        117	        941	        227	        229	        287	        902	
+        265	        211	        655	        419	        949	        177	        448	        229	        283	        706	        707	        833	         45	         74	        530	        744	
+        502	         32	        430	        312	        947	        317	        473	         13	        677	        501	         15	        274	        901	        547	        994	        313	
+        301	        867	        387	        598	        746	         40	        999	        877	        456	        934	        908	        608	        433	        876	         58	        113	
+         83	        240	        530	         40	        751	        810	         41	        950	        186	        777	        314	        372	        191	        783	        229	        413	
+        657	        982	        704	        362	        944	        951	        444	        362	         10	        741	        628	        195	        418	        445	        744	        388	
+
+Matrix B:
+        164	          2	        585	        729	        465	        982	        524	        504	        498	         95	        253	        419	        141	        830	        818	        202	
+        116	         58	        985	        247	        348	        389	        622	        436	        349	        656	        165	        294	        621	        838	        395	        357	
+        138	        859	        383	        606	        467	        759	        737	        779	        534	        462	        607	        883	        484	        820	        994	        937	
+        808	        922	        517	        633	        672	        480	        118	        219	         21	         36	        165	        283	        307	        679	        927	        715	
+        689	        114	        412	        258	        928	        422	        555	        795	        406	        528	        602	        148	        245	         25	        704	        912	
+        555	        853	        167	        913	        758	        686	        939	        352	        773	        327	        693	        113	        422	        234	        473	        286	
+        141	        715	        221	        213	        875	         32	        283	        514	        878	        310	        847	        727	        426	        943	        917	         55	
+         60	        673	        670	        377	        431	        412	        835	        184	        896	        720	        442	        350	        556	        774	        678	        690	
+        250	        585	        293	        867	        444	        176	        784	        984	        551	        669	        259	        267	        518	        850	        294	        292	
+        110	        293	        613	        920	        729	        832	        800	        473	        670	        279	        410	        407	        410	        255	        143	        956	
+         53	        781	        578	        157	        653	        531	        731	        566	        682	         23	        193	        854	        742	        344	        171	        866	
+        132	        553	        465	        272	        982	        956	        597	        749	        406	         83	        287	        639	        891	        753	        259	        927	
+        170	        384	        776	        284	        344	        729	        981	        420	        682	        502	        866	        693	        127	        268	        822	        247	
+        213	        999	        533	         40	        466	        485	        990	         97	        269	        159	        163	         68	        894	         45	        836	        195	
+        693	        493	         57	        965	        632	        633	        202	        792	        112	        227	         79	        852	        149	        209	        155	        772	
+        845	        886	        747	        361	        696	        649	        962	        740	        962	        806	        104	        990	        288	        398	        344	        514	
+
+Matrix R:
+    1972304	    3982275	    3125707	    3890762	    4505465	    4683235	    4240131	    4071675	    3346805	    1822246	    2346916	    3950258	    3262947	    3848201	    3754298	    4436379	
+    2389830	    5685394	    4573007	    4460568	    5406965	    5106410	    6042265	    5190580	    5485087	    3380355	    3779635	    5447569	    4075592	    5779969	    5739355	    4955121	
+    3177404	    5589041	    5117731	    5519374	    6539367	    6130407	    6999111	    6070852	    5866349	    3807183	    4401145	    5342256	    4462927	    5449210	    5626533	    6167743	
+    2324132	    4186477	    3143335	    3180413	    4145349	    3458234	    4801308	    3686392	    4020435	    2933267	    2715158	    3012162	    3075749	    3555610	    4130692	    3333193	
+    2819569	    5499003	    4872111	    5007384	    5481300	    5647641	    6221197	    5062825	    4825323	    3445425	    3218685	    4684345	    4409180	    5621751	    5499654	    5245849	
+    1551291	    4556780	    3823598	    2924653	    4490741	    4173747	    5214242	    3535245	    4712204	    2671197	    3419736	    4108418	    3628369	    4093482	    4391304	    3919730	
+    2528055	    4775883	    4099890	    4585065	    5201655	    4976409	    6188307	    4761843	    5037621	    3504531	    3876568	    4285608	    3711061	    3996014	    4667802	    5012356	
+    2227219	    3679247	    3137604	    3840025	    4279141	    4337232	    4557735	    3749994	    3379025	    2374733	    2276179	    3435813	    3152728	    2974938	    2711590	    4076607	
+    2852084	    4116327	    4358578	    3813805	    5031867	    4440845	    5059906	    4415343	    4333233	    3099049	    3264571	    4302320	    3189895	    4029335	    4757269	    4547816	
+     881709	    2393962	    1948263	    1960068	    2202665	    2407567	    2701361	    2211302	    2142780	    1207546	    1610212	    2366806	    1802600	    2006496	    2123698	    2585725	
+    2185555	    3400416	    3219416	    2721568	    4324740	    3824787	    4170727	    3814463	    3574485	    2495114	    2447470	    3564118	    2917001	    3287495	    3289567	    3762578	
+    2641101	    4092244	    3475361	    3523889	    5112394	    4367164	    4554159	    4549616	    3959830	    2570027	    2651770	    4159615	    3307384	    3596531	    3615237	    5100083	
+    2777698	    3751069	    3130280	    3946064	    4549202	    4179486	    4638056	    4347425	    3558031	    2671209	    3083719	    3603039	    2622128	    3074968	    4202972	    3929219	
+    2157196	    5114249	    5014195	    3636377	    5744788	    4720470	    6063246	    4500349	    5057699	    3243659	    3648270	    4226880	    4778511	    4957129	    5298990	    5269006	
+    2081329	    4073242	    3371258	    3248684	    4234859	    3995184	    5195497	    3296197	    3979287	    2754288	    2745156	    2810982	    3357706	    2757073	    3625119	    4204807	
+    3026184	    4613568	    4501429	    4556704	    5598306	    5330845	    5911742	    4723959	    4756824	    3258841	    3595932	    4287848	    3799574	    4138609	    4958853	    5208630	
+HW/SW result match!
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'mat_mul_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 100000ns
+launch_simulation: Time (s): cpu = 00:00:13 ; elapsed = 00:00:18 . Memory (MB): peak = 767.234 ; gain = 68.859
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'mat_mul_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj mat_mul_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mat_mul
+INFO: [VRFC 10-311] analyzing module bram
+INFO: [VRFC 10-311] analyzing module MAC
+INFO: [VRFC 10-311] analyzing module AGU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mat_mul_tb
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto c7db0e12a9d84bbd9ea4a69b7f056d0c --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot mat_mul_tb_behav xil_defaultlib.mat_mul_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.AGU_default
+Compiling module xil_defaultlib.bram_default
+Compiling module xil_defaultlib.MAC_default
+Compiling module xil_defaultlib.mat_mul_default
+Compiling module xil_defaultlib.mat_mul_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot mat_mul_tb_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "mat_mul_tb_behav -key {Behavioral:sim_1:Functional:mat_mul_tb} -tclbatch {mat_mul_tb.tcl} -view {C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/behav1.wcfg} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+open_wave_config C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/behav1.wcfg
+source mat_mul_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 100000ns
+
+Matrix A:
+        848	         24	
+        880	        440	
+
+Matrix B:
+        164	          2	
+        585	        729	
+
+Matrix R:
+     153112	      19192	
+     401720	     322520	
+HW/SW result mismatch! A[          0][          0]=        848; B[          0][          0]=        164; res_sw=     153112; res_hw=     322520
+HW/SW result mismatch! A[          0][          1]=         24; B[          0][          1]=          2; res_sw=      19192; res_hw=          x
+HW/SW result mismatch! A[          1][          0]=        880; B[          1][          0]=        585; res_sw=     401720; res_hw=          x
+HW/SW result mismatch! A[          1][          1]=        440; B[          1][          1]=        729; res_sw=     322520; res_hw=          x
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'mat_mul_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 100000ns
+launch_simulation: Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 802.910 ; gain = 0.000
+current_wave_config {behav1.wcfg}
+behav1.wcfg
+add_wave {{/mat_mul_tb/accelerator/inst_bramA}} 
+relaunch_sim
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'mat_mul_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj mat_mul_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mat_mul
+INFO: [VRFC 10-311] analyzing module bram
+INFO: [VRFC 10-311] analyzing module MAC
+INFO: [VRFC 10-311] analyzing module AGU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mat_mul_tb
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto c7db0e12a9d84bbd9ea4a69b7f056d0c --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot mat_mul_tb_behav xil_defaultlib.mat_mul_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.AGU_default
+Compiling module xil_defaultlib.bram_default
+Compiling module xil_defaultlib.MAC_default
+Compiling module xil_defaultlib.mat_mul_default
+Compiling module xil_defaultlib.mat_mul_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot mat_mul_tb_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+
+Matrix A:
+        848	         24	
+        880	        440	
+
+Matrix B:
+        164	          2	
+        585	        729	
+
+Matrix R:
+     153112	      19192	
+     401720	     322520	
+HW/SW result mismatch! A[          0][          0]=        848; B[          0][          0]=        164; res_sw=     153112; res_hw=     322520
+HW/SW result mismatch! A[          0][          1]=         24; B[          0][          1]=          2; res_sw=      19192; res_hw=          x
+HW/SW result mismatch! A[          1][          0]=        880; B[          1][          0]=        585; res_sw=     401720; res_hw=          x
+HW/SW result mismatch! A[          1][          1]=        440; B[          1][          1]=        729; res_sw=     322520; res_hw=          x
+relaunch_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 802.910 ; gain = 0.000
+current_wave_config {behav1.wcfg}
+behav1.wcfg
+add_wave {{/mat_mul_tb/accelerator/inst_bramB}} 
+relaunch_sim
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'mat_mul_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj mat_mul_tb_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto c7db0e12a9d84bbd9ea4a69b7f056d0c --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot mat_mul_tb_behav xil_defaultlib.mat_mul_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+
+Matrix A:
+        848	         24	
+        880	        440	
+
+Matrix B:
+        164	          2	
+        585	        729	
+
+Matrix R:
+     153112	      19192	
+     401720	     322520	
+HW/SW result mismatch! A[          0][          0]=        848; B[          0][          0]=        164; res_sw=     153112; res_hw=     322520
+HW/SW result mismatch! A[          0][          1]=         24; B[          0][          1]=          2; res_sw=      19192; res_hw=          x
+HW/SW result mismatch! A[          1][          0]=        880; B[          1][          0]=        585; res_sw=     401720; res_hw=          x
+HW/SW result mismatch! A[          1][          1]=        440; B[          1][          1]=        729; res_sw=     322520; res_hw=          x
+relaunch_sim: Time (s): cpu = 00:00:00 ; elapsed = 00:00:06 . Memory (MB): peak = 802.910 ; gain = 0.000
+current_wave_config {behav1.wcfg}
+behav1.wcfg
+add_wave {{/mat_mul_tb/accelerator/inst_mac}} 
+relaunch_sim
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'mat_mul_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj mat_mul_tb_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto c7db0e12a9d84bbd9ea4a69b7f056d0c --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot mat_mul_tb_behav xil_defaultlib.mat_mul_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+
+Matrix A:
+        848	         24	
+        880	        440	
+
+Matrix B:
+        164	          2	
+        585	        729	
+
+Matrix R:
+     153112	      19192	
+     401720	     322520	
+HW/SW result mismatch! A[          0][          0]=        848; B[          0][          0]=        164; res_sw=     153112; res_hw=     322520
+HW/SW result mismatch! A[          0][          1]=         24; B[          0][          1]=          2; res_sw=      19192; res_hw=          x
+HW/SW result mismatch! A[          1][          0]=        880; B[          1][          0]=        585; res_sw=     401720; res_hw=          x
+HW/SW result mismatch! A[          1][          1]=        440; B[          1][          1]=        729; res_sw=     322520; res_hw=          x
+relaunch_sim: Time (s): cpu = 00:00:01 ; elapsed = 00:00:05 . Memory (MB): peak = 802.910 ; gain = 0.000
+relaunch_sim
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'mat_mul_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj mat_mul_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mat_mul
+INFO: [VRFC 10-311] analyzing module bram
+INFO: [VRFC 10-311] analyzing module MAC
+INFO: [VRFC 10-311] analyzing module AGU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mat_mul_tb
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto c7db0e12a9d84bbd9ea4a69b7f056d0c --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot mat_mul_tb_behav xil_defaultlib.mat_mul_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.AGU_default
+Compiling module xil_defaultlib.bram_default
+Compiling module xil_defaultlib.MAC_default
+Compiling module xil_defaultlib.mat_mul_default
+Compiling module xil_defaultlib.mat_mul_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot mat_mul_tb_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+
+Matrix A:
+        848	         24	
+        880	        440	
+
+Matrix B:
+        164	          2	
+        585	        729	
+
+Matrix R:
+     153112	      19192	
+     401720	     322520	
+HW/SW result mismatch! A[          0][          0]=        848; B[          0][          0]=        164; res_sw=     153112; res_hw=     575784
+HW/SW result mismatch! A[          0][          1]=         24; B[          0][          1]=          2; res_sw=      19192; res_hw=          x
+HW/SW result mismatch! A[          1][          0]=        880; B[          1][          0]=        585; res_sw=     401720; res_hw=          x
+HW/SW result mismatch! A[          1][          1]=        440; B[          1][          1]=        729; res_sw=     322520; res_hw=          x
+relaunch_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:08 . Memory (MB): peak = 802.910 ; gain = 0.000
+relaunch_sim
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'mat_mul_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj mat_mul_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mat_mul
+INFO: [VRFC 10-311] analyzing module bram
+INFO: [VRFC 10-311] analyzing module MAC
+INFO: [VRFC 10-311] analyzing module AGU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mat_mul_tb
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto c7db0e12a9d84bbd9ea4a69b7f056d0c --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot mat_mul_tb_behav xil_defaultlib.mat_mul_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.AGU_default
+Compiling module xil_defaultlib.bram_default
+Compiling module xil_defaultlib.MAC_default
+Compiling module xil_defaultlib.mat_mul_default
+Compiling module xil_defaultlib.mat_mul_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot mat_mul_tb_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+
+Matrix A:
+        848	         24	
+        880	        440	
+
+Matrix B:
+        164	          2	
+        585	        729	
+
+Matrix R:
+     153112	      19192	
+     401720	     322520	
+HW/SW result mismatch! A[          0][          0]=        848; B[          0][          0]=        164; res_sw=     153112; res_hw=       1760
+HW/SW result mismatch! A[          0][          1]=         24; B[          0][          1]=          2; res_sw=      19192; res_hw=          x
+HW/SW result mismatch! A[          1][          0]=        880; B[          1][          0]=        585; res_sw=     401720; res_hw=          x
+HW/SW result mismatch! A[          1][          1]=        440; B[          1][          1]=        729; res_sw=     322520; res_hw=          x
+relaunch_sim: Time (s): cpu = 00:00:01 ; elapsed = 00:00:09 . Memory (MB): peak = 802.910 ; gain = 0.000
+relaunch_sim
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'mat_mul_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj mat_mul_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mat_mul
+INFO: [VRFC 10-311] analyzing module bram
+INFO: [VRFC 10-311] analyzing module MAC
+INFO: [VRFC 10-311] analyzing module AGU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mat_mul_tb
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto c7db0e12a9d84bbd9ea4a69b7f056d0c --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot mat_mul_tb_behav xil_defaultlib.mat_mul_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.AGU_default
+Compiling module xil_defaultlib.bram_default
+Compiling module xil_defaultlib.MAC_default
+Compiling module xil_defaultlib.mat_mul_default
+Compiling module xil_defaultlib.mat_mul_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot mat_mul_tb_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+
+Matrix A:
+        848	         24	
+        880	        440	
+
+Matrix B:
+        164	          2	
+        585	        729	
+
+Matrix R:
+     153112	      19192	
+     401720	     322520	
+relaunch_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:09 . Memory (MB): peak = 802.910 ; gain = 0.000
+run 200000000 ns
+run: Time (s): cpu = 00:00:27 ; elapsed = 00:00:27 . Memory (MB): peak = 802.910 ; gain = 0.000
+relaunch_sim
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'mat_mul_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj mat_mul_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mat_mul
+INFO: [VRFC 10-311] analyzing module bram
+INFO: [VRFC 10-311] analyzing module MAC
+INFO: [VRFC 10-311] analyzing module AGU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mat_mul_tb
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto c7db0e12a9d84bbd9ea4a69b7f056d0c --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot mat_mul_tb_behav xil_defaultlib.mat_mul_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.AGU_default
+Compiling module xil_defaultlib.bram_default
+Compiling module xil_defaultlib.MAC_default
+Compiling module xil_defaultlib.mat_mul_default
+Compiling module xil_defaultlib.mat_mul_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot mat_mul_tb_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '2' seconds
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+
+Matrix A:
+        848	         24	
+        880	        440	
+
+Matrix B:
+        164	          2	
+        585	        729	
+
+Matrix R:
+     153112	      19192	
+     401720	     322520	
+HW/SW result mismatch! A[          0][          0]=        848; B[          0][          0]=        164; res_sw=     153112; res_hw=     322520
+HW/SW result mismatch! A[          0][          1]=         24; B[          0][          1]=          2; res_sw=      19192; res_hw=          x
+HW/SW result mismatch! A[          1][          0]=        880; B[          1][          0]=        585; res_sw=     401720; res_hw=          x
+HW/SW result mismatch! A[          1][          1]=        440; B[          1][          1]=        729; res_sw=     322520; res_hw=          x
+relaunch_sim: Time (s): cpu = 00:00:01 ; elapsed = 00:00:09 . Memory (MB): peak = 802.910 ; gain = 0.000
+relaunch_sim
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'mat_mul_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj mat_mul_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mat_mul
+INFO: [VRFC 10-311] analyzing module bram
+INFO: [VRFC 10-311] analyzing module MAC
+INFO: [VRFC 10-311] analyzing module AGU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mat_mul_tb
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto c7db0e12a9d84bbd9ea4a69b7f056d0c --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot mat_mul_tb_behav xil_defaultlib.mat_mul_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.AGU_default
+Compiling module xil_defaultlib.bram_default
+Compiling module xil_defaultlib.MAC_default
+Compiling module xil_defaultlib.mat_mul_default
+Compiling module xil_defaultlib.mat_mul_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot mat_mul_tb_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+
+Matrix A:
+        848	         24	        880	        440	        101	         83	        402	         63	        341	        838	        374	        951	        103	        515	        746	        249	
+        960	         32	        935	        612	        102	          9	        982	        988	        970	        177	        971	        444	        866	        302	        490	        484	
+        720	        547	        885	        568	        873	        817	        554	        365	        908	        890	        975	        593	        845	         49	        443	        407	
+        478	        109	        451	        211	        677	        555	        541	        762	        791	         51	        140	        255	        187	        671	        176	        666	
+        938	        746	        968	        830	        102	        373	        341	        681	        835	        569	        313	        675	        360	        677	        551	        526	
+        301	        289	        611	        117	         74	        470	        926	        951	         49	        390	        712	        680	        818	        441	        116	        348	
+        247	        521	        966	          2	        714	        929	        448	        597	        510	        898	        513	        176	        726	        389	        625	        319	
+         47	        647	        330	         80	         82	        754	        101	        142	        266	        948	         83	        904	        339	        422	        999	        476	
+        586	        816	        280	        627	        895	        156	        737	        395	        228	        512	        687	          5	        811	        288	        777	        470	
+        164	        143	        756	        234	         75	        214	         46	        104	        233	        305	        822	        104	        432	         38	        172	         14	
+        257	        563	        548	         89	        631	        290	        583	         40	         88	        449	        117	        941	        227	        229	        287	        902	
+        265	        211	        655	        419	        949	        177	        448	        229	        283	        706	        707	        833	         45	         74	        530	        744	
+        502	         32	        430	        312	        947	        317	        473	         13	        677	        501	         15	        274	        901	        547	        994	        313	
+        301	        867	        387	        598	        746	         40	        999	        877	        456	        934	        908	        608	        433	        876	         58	        113	
+         83	        240	        530	         40	        751	        810	         41	        950	        186	        777	        314	        372	        191	        783	        229	        413	
+        657	        982	        704	        362	        944	        951	        444	        362	         10	        741	        628	        195	        418	        445	        744	        388	
+
+Matrix B:
+        164	          2	        585	        729	        465	        982	        524	        504	        498	         95	        253	        419	        141	        830	        818	        202	
+        116	         58	        985	        247	        348	        389	        622	        436	        349	        656	        165	        294	        621	        838	        395	        357	
+        138	        859	        383	        606	        467	        759	        737	        779	        534	        462	        607	        883	        484	        820	        994	        937	
+        808	        922	        517	        633	        672	        480	        118	        219	         21	         36	        165	        283	        307	        679	        927	        715	
+        689	        114	        412	        258	        928	        422	        555	        795	        406	        528	        602	        148	        245	         25	        704	        912	
+        555	        853	        167	        913	        758	        686	        939	        352	        773	        327	        693	        113	        422	        234	        473	        286	
+        141	        715	        221	        213	        875	         32	        283	        514	        878	        310	        847	        727	        426	        943	        917	         55	
+         60	        673	        670	        377	        431	        412	        835	        184	        896	        720	        442	        350	        556	        774	        678	        690	
+        250	        585	        293	        867	        444	        176	        784	        984	        551	        669	        259	        267	        518	        850	        294	        292	
+        110	        293	        613	        920	        729	        832	        800	        473	        670	        279	        410	        407	        410	        255	        143	        956	
+         53	        781	        578	        157	        653	        531	        731	        566	        682	         23	        193	        854	        742	        344	        171	        866	
+        132	        553	        465	        272	        982	        956	        597	        749	        406	         83	        287	        639	        891	        753	        259	        927	
+        170	        384	        776	        284	        344	        729	        981	        420	        682	        502	        866	        693	        127	        268	        822	        247	
+        213	        999	        533	         40	        466	        485	        990	         97	        269	        159	        163	         68	        894	         45	        836	        195	
+        693	        493	         57	        965	        632	        633	        202	        792	        112	        227	         79	        852	        149	        209	        155	        772	
+        845	        886	        747	        361	        696	        649	        962	        740	        962	        806	        104	        990	        288	        398	        344	        514	
+
+Matrix R:
+    1972304	    3982275	    3125707	    3890762	    4505465	    4683235	    4240131	    4071675	    3346805	    1822246	    2346916	    3950258	    3262947	    3848201	    3754298	    4436379	
+    2389830	    5685394	    4573007	    4460568	    5406965	    5106410	    6042265	    5190580	    5485087	    3380355	    3779635	    5447569	    4075592	    5779969	    5739355	    4955121	
+    3177404	    5589041	    5117731	    5519374	    6539367	    6130407	    6999111	    6070852	    5866349	    3807183	    4401145	    5342256	    4462927	    5449210	    5626533	    6167743	
+    2324132	    4186477	    3143335	    3180413	    4145349	    3458234	    4801308	    3686392	    4020435	    2933267	    2715158	    3012162	    3075749	    3555610	    4130692	    3333193	
+    2819569	    5499003	    4872111	    5007384	    5481300	    5647641	    6221197	    5062825	    4825323	    3445425	    3218685	    4684345	    4409180	    5621751	    5499654	    5245849	
+    1551291	    4556780	    3823598	    2924653	    4490741	    4173747	    5214242	    3535245	    4712204	    2671197	    3419736	    4108418	    3628369	    4093482	    4391304	    3919730	
+    2528055	    4775883	    4099890	    4585065	    5201655	    4976409	    6188307	    4761843	    5037621	    3504531	    3876568	    4285608	    3711061	    3996014	    4667802	    5012356	
+    2227219	    3679247	    3137604	    3840025	    4279141	    4337232	    4557735	    3749994	    3379025	    2374733	    2276179	    3435813	    3152728	    2974938	    2711590	    4076607	
+    2852084	    4116327	    4358578	    3813805	    5031867	    4440845	    5059906	    4415343	    4333233	    3099049	    3264571	    4302320	    3189895	    4029335	    4757269	    4547816	
+     881709	    2393962	    1948263	    1960068	    2202665	    2407567	    2701361	    2211302	    2142780	    1207546	    1610212	    2366806	    1802600	    2006496	    2123698	    2585725	
+    2185555	    3400416	    3219416	    2721568	    4324740	    3824787	    4170727	    3814463	    3574485	    2495114	    2447470	    3564118	    2917001	    3287495	    3289567	    3762578	
+    2641101	    4092244	    3475361	    3523889	    5112394	    4367164	    4554159	    4549616	    3959830	    2570027	    2651770	    4159615	    3307384	    3596531	    3615237	    5100083	
+    2777698	    3751069	    3130280	    3946064	    4549202	    4179486	    4638056	    4347425	    3558031	    2671209	    3083719	    3603039	    2622128	    3074968	    4202972	    3929219	
+    2157196	    5114249	    5014195	    3636377	    5744788	    4720470	    6063246	    4500349	    5057699	    3243659	    3648270	    4226880	    4778511	    4957129	    5298990	    5269006	
+    2081329	    4073242	    3371258	    3248684	    4234859	    3995184	    5195497	    3296197	    3979287	    2754288	    2745156	    2810982	    3357706	    2757073	    3625119	    4204807	
+    3026184	    4613568	    4501429	    4556704	    5598306	    5330845	    5911742	    4723959	    4756824	    3258841	    3595932	    4287848	    3799574	    4138609	    4958853	    5208630	
+HW/SW result match!
+relaunch_sim: Time (s): cpu = 00:00:02 ; elapsed = 00:00:10 . Memory (MB): peak = 841.223 ; gain = 38.312
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.runs/synth_1
+
+launch_runs synth_1 -jobs 4
+[Wed Nov  5 18:14:26 2025] Launched synth_1...
+Run output will be captured here: C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.runs/synth_1/runme.log
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7z020clg484-1
+INFO: [Netlist 29-17] Analyzing 18 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2018.3
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1174.043 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+open_run: Time (s): cpu = 00:00:17 ; elapsed = 00:00:12 . Memory (MB): peak = 1314.430 ; gain = 432.008
+save_wave_config {C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/behav1.wcfg}
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'mat_mul_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj mat_mul_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mat_mul
+INFO: [VRFC 10-311] analyzing module bram
+INFO: [VRFC 10-311] analyzing module MAC
+INFO: [VRFC 10-311] analyzing module AGU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mat_mul_tb
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto c7db0e12a9d84bbd9ea4a69b7f056d0c --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot mat_mul_tb_behav xil_defaultlib.mat_mul_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.AGU_default
+Compiling module xil_defaultlib.bram_default
+Compiling module xil_defaultlib.MAC_default
+Compiling module xil_defaultlib.mat_mul_default
+Compiling module xil_defaultlib.mat_mul_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot mat_mul_tb_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "mat_mul_tb_behav -key {Behavioral:sim_1:Functional:mat_mul_tb} -tclbatch {mat_mul_tb.tcl} -view {C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/behav1.wcfg} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+open_wave_config C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/behav1.wcfg
+source mat_mul_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 100000ns
+
+Matrix A:
+        848	         24	        880	        440	        101	         83	        402	         63	        341	        838	        374	        951	        103	        515	        746	        249	
+        960	         32	        935	        612	        102	          9	        982	        988	        970	        177	        971	        444	        866	        302	        490	        484	
+        720	        547	        885	        568	        873	        817	        554	        365	        908	        890	        975	        593	        845	         49	        443	        407	
+        478	        109	        451	        211	        677	        555	        541	        762	        791	         51	        140	        255	        187	        671	        176	        666	
+        938	        746	        968	        830	        102	        373	        341	        681	        835	        569	        313	        675	        360	        677	        551	        526	
+        301	        289	        611	        117	         74	        470	        926	        951	         49	        390	        712	        680	        818	        441	        116	        348	
+        247	        521	        966	          2	        714	        929	        448	        597	        510	        898	        513	        176	        726	        389	        625	        319	
+         47	        647	        330	         80	         82	        754	        101	        142	        266	        948	         83	        904	        339	        422	        999	        476	
+        586	        816	        280	        627	        895	        156	        737	        395	        228	        512	        687	          5	        811	        288	        777	        470	
+        164	        143	        756	        234	         75	        214	         46	        104	        233	        305	        822	        104	        432	         38	        172	         14	
+        257	        563	        548	         89	        631	        290	        583	         40	         88	        449	        117	        941	        227	        229	        287	        902	
+        265	        211	        655	        419	        949	        177	        448	        229	        283	        706	        707	        833	         45	         74	        530	        744	
+        502	         32	        430	        312	        947	        317	        473	         13	        677	        501	         15	        274	        901	        547	        994	        313	
+        301	        867	        387	        598	        746	         40	        999	        877	        456	        934	        908	        608	        433	        876	         58	        113	
+         83	        240	        530	         40	        751	        810	         41	        950	        186	        777	        314	        372	        191	        783	        229	        413	
+        657	        982	        704	        362	        944	        951	        444	        362	         10	        741	        628	        195	        418	        445	        744	        388	
+
+Matrix B:
+        164	          2	        585	        729	        465	        982	        524	        504	        498	         95	        253	        419	        141	        830	        818	        202	
+        116	         58	        985	        247	        348	        389	        622	        436	        349	        656	        165	        294	        621	        838	        395	        357	
+        138	        859	        383	        606	        467	        759	        737	        779	        534	        462	        607	        883	        484	        820	        994	        937	
+        808	        922	        517	        633	        672	        480	        118	        219	         21	         36	        165	        283	        307	        679	        927	        715	
+        689	        114	        412	        258	        928	        422	        555	        795	        406	        528	        602	        148	        245	         25	        704	        912	
+        555	        853	        167	        913	        758	        686	        939	        352	        773	        327	        693	        113	        422	        234	        473	        286	
+        141	        715	        221	        213	        875	         32	        283	        514	        878	        310	        847	        727	        426	        943	        917	         55	
+         60	        673	        670	        377	        431	        412	        835	        184	        896	        720	        442	        350	        556	        774	        678	        690	
+        250	        585	        293	        867	        444	        176	        784	        984	        551	        669	        259	        267	        518	        850	        294	        292	
+        110	        293	        613	        920	        729	        832	        800	        473	        670	        279	        410	        407	        410	        255	        143	        956	
+         53	        781	        578	        157	        653	        531	        731	        566	        682	         23	        193	        854	        742	        344	        171	        866	
+        132	        553	        465	        272	        982	        956	        597	        749	        406	         83	        287	        639	        891	        753	        259	        927	
+        170	        384	        776	        284	        344	        729	        981	        420	        682	        502	        866	        693	        127	        268	        822	        247	
+        213	        999	        533	         40	        466	        485	        990	         97	        269	        159	        163	         68	        894	         45	        836	        195	
+        693	        493	         57	        965	        632	        633	        202	        792	        112	        227	         79	        852	        149	        209	        155	        772	
+        845	        886	        747	        361	        696	        649	        962	        740	        962	        806	        104	        990	        288	        398	        344	        514	
+
+Matrix R:
+    1972304	    3982275	    3125707	    3890762	    4505465	    4683235	    4240131	    4071675	    3346805	    1822246	    2346916	    3950258	    3262947	    3848201	    3754298	    4436379	
+    2389830	    5685394	    4573007	    4460568	    5406965	    5106410	    6042265	    5190580	    5485087	    3380355	    3779635	    5447569	    4075592	    5779969	    5739355	    4955121	
+    3177404	    5589041	    5117731	    5519374	    6539367	    6130407	    6999111	    6070852	    5866349	    3807183	    4401145	    5342256	    4462927	    5449210	    5626533	    6167743	
+    2324132	    4186477	    3143335	    3180413	    4145349	    3458234	    4801308	    3686392	    4020435	    2933267	    2715158	    3012162	    3075749	    3555610	    4130692	    3333193	
+    2819569	    5499003	    4872111	    5007384	    5481300	    5647641	    6221197	    5062825	    4825323	    3445425	    3218685	    4684345	    4409180	    5621751	    5499654	    5245849	
+    1551291	    4556780	    3823598	    2924653	    4490741	    4173747	    5214242	    3535245	    4712204	    2671197	    3419736	    4108418	    3628369	    4093482	    4391304	    3919730	
+    2528055	    4775883	    4099890	    4585065	    5201655	    4976409	    6188307	    4761843	    5037621	    3504531	    3876568	    4285608	    3711061	    3996014	    4667802	    5012356	
+    2227219	    3679247	    3137604	    3840025	    4279141	    4337232	    4557735	    3749994	    3379025	    2374733	    2276179	    3435813	    3152728	    2974938	    2711590	    4076607	
+    2852084	    4116327	    4358578	    3813805	    5031867	    4440845	    5059906	    4415343	    4333233	    3099049	    3264571	    4302320	    3189895	    4029335	    4757269	    4547816	
+     881709	    2393962	    1948263	    1960068	    2202665	    2407567	    2701361	    2211302	    2142780	    1207546	    1610212	    2366806	    1802600	    2006496	    2123698	    2585725	
+    2185555	    3400416	    3219416	    2721568	    4324740	    3824787	    4170727	    3814463	    3574485	    2495114	    2447470	    3564118	    2917001	    3287495	    3289567	    3762578	
+    2641101	    4092244	    3475361	    3523889	    5112394	    4367164	    4554159	    4549616	    3959830	    2570027	    2651770	    4159615	    3307384	    3596531	    3615237	    5100083	
+    2777698	    3751069	    3130280	    3946064	    4549202	    4179486	    4638056	    4347425	    3558031	    2671209	    3083719	    3603039	    2622128	    3074968	    4202972	    3929219	
+    2157196	    5114249	    5014195	    3636377	    5744788	    4720470	    6063246	    4500349	    5057699	    3243659	    3648270	    4226880	    4778511	    4957129	    5298990	    5269006	
+    2081329	    4073242	    3371258	    3248684	    4234859	    3995184	    5195497	    3296197	    3979287	    2754288	    2745156	    2810982	    3357706	    2757073	    3625119	    4204807	
+    3026184	    4613568	    4501429	    4556704	    5598306	    5330845	    5911742	    4723959	    4756824	    3258841	    3595932	    4287848	    3799574	    4138609	    4958853	    5208630	
+HW/SW result match!
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'mat_mul_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 100000ns
+launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:08 . Memory (MB): peak = 1831.953 ; gain = 6.215
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Thu Nov  6 01:23:59 2025...

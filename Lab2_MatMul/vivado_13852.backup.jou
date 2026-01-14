@@ -1,0 +1,141 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Tue Oct 21 10:40:52 2025
+# Process ID: 13852
+# Current directory: C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent21324 C:\Users\Samo\Desktop\Lab2_handout\Lab2_MatMul\Lab2_MatMul.xpr
+# Log file: C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/vivado.log
+# Journal file: C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/Lab2_MatMul.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+open_wave_config C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/behav1.wcfg
+source mat_mul_tb.tcl
+relaunch_sim
+current_wave_config {behav1.wcfg}
+add_wave {{/mat_mul_tb/accelerator/inst_bramR}} 
+relaunch_sim
+save_wave_config {C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/behav1.wcfg}
+close_sim
+launch_simulation
+open_wave_config C:/Users/Samo/Desktop/Lab2_handout/Lab2_MatMul/behav1.wcfg
+source mat_mul_tb.tcl
+relaunch_sim
+relaunch_sim
+relaunch_sim
+relaunch_sim
+relaunch_sim
+relaunch_sim
+add_bp {C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul.v} 216
+add_bp {C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul.v} 270
+remove_bps -file {C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul.v} -line 216
+relaunch_sim
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+relaunch_sim
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+relaunch_sim
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+relaunch_sim
+remove_bps -file {C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul.v} -line 270
+relaunch_sim
+add_bp {C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul.v} 270
+relaunch_sim
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+remove_bps -file {C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul.v} -line 270
+relaunch_sim
+relaunch_sim
+add_bp {C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul.v} 270
+relaunch_sim
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+relaunch_sim
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+run 300 ns
+remove_bps -file {C:/Users/Samo/Desktop/Lab2_handout/src/hdl/mat_mul.v} -line 270
+relaunch_sim
+close_sim
